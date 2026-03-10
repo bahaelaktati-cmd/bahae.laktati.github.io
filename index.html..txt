@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Les Plateformes de Streaming</title>
+<style>
+body{font-family:Arial, sans-serif;margin:0;background:#f4f4f4;color:#333}
+header{background:#111;color:white;padding:30px;text-align:center}
+nav{background:#222;padding:12px;text-align:center}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold}
+nav a:hover{color:#ff3c3c}
+section{padding:40px;max-width:1000px;margin:auto}
+.card{background:white;padding:25px;border-radius:10px;margin-bottom:25px;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+h2{margin-top:0}
+.platforms{display:flex;gap:20px;flex-wrap:wrap}
+.platform{flex:1;min-width:250px;background:#fafafa;border-radius:8px;padding:15px;border:1px solid #ddd}
+footer{background:#111;color:white;text-align:center;padding:15px;margin-top:30px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Les Plateformes de Streaming</h1>
+<p>Étude sur l'impact des plateformes numériques comme Netflix et Spotify</p>
+</header>
+
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#definition">Définition</a>
+<a href="#plateformes">Plateformes</a>
+<a href="#impact">Impact</a>
+<a href="#avantages">Avantages</a>
+<a href="#conclusion">Conclusion</a>
+</nav>
+
+<section id="accueil">
+<div class="card">
+<h2>Introduction</h2>
+<p>Les plateformes de streaming ont profondément transformé la manière dont nous consommons la musique, les films et les séries. Grâce à Internet et aux technologies numériques, les utilisateurs peuvent accéder instantanément à une grande variété de contenus depuis leurs appareils.</p>
+</div>
+</section>
+
+<section id="definition">
+<div class="card">
+<h2>Qu'est‑ce que le streaming ?</h2>
+<p>Le streaming est une technologie qui permet de lire un contenu audio ou vidéo directement sur Internet sans avoir besoin de le télécharger complètement. Cette technologie est devenue très populaire grâce aux plateformes numériques modernes.</p>
+</div>
+</section>
+
+<section id="plateformes">
+<div class="card">
+<h2>Principales plateformes de streaming</h2>
+<div class="platforms">
+
+<div class="platform">
+<h3>Netflix</h3>
+<p>Netflix est une plateforme de streaming vidéo qui propose des films, séries et documentaires accessibles par abonnement dans de nombreux pays.</p>
+</div>
+
+<div class="platform">
+<h3>Spotify</h3>
+<p>Spotify est une plateforme de streaming musical permettant d'écouter des millions de chansons, albums et podcasts à tout moment.</p>
+</div>
+
+<div class="platform">
+<h3>YouTube</h3>
+<p>YouTube permet de regarder des vidéos en streaming gratuitement ou avec abonnement premium, incluant musique, films et contenu éducatif.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="impact">
+<div class="card">
+<h2>Impact des plateformes de streaming</h2>
+<ul>
+<li>Transformation de l'industrie musicale et cinématographique</li>
+<li>Accès rapide et mondial aux contenus</li>
+<li>Nouveaux modèles économiques pour les artistes et producteurs</li>
+<li>Influence sur les habitudes de consommation culturelle</li>
+</ul>
+</div>
+</section>
+
+<section id="avantages">
+<div class="card">
+<h2>Avantages</h2>
+<ul>
+<li>Grande bibliothèque de contenus</li>
+<li>Accessibilité sur plusieurs appareils</li>
+<li>Recommandations personnalisées grâce aux algorithmes</li>
+<li>Possibilité de découvrir de nouveaux artistes et films</li>
+</ul>
+</div>
+</section>
+
+<section id="conclusion">
+<div class="card">
+<h2>Conclusion</h2>
+<p>Les plateformes de streaming représentent aujourd'hui un élément central de la culture numérique. Elles offrent de nouvelles opportunités pour les créateurs et transforment profondément l'accès à la musique, au cinéma et aux séries dans le monde entier.</p>
+</div>
+</section>
+
+<footer>
+<p>Projet Universitaire - Humanités Numériques | 2026</p>
+</footer>
+
+</body>
+</html>
+
